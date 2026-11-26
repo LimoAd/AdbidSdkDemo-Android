@@ -3,8 +3,7 @@ apply from: "config.gradle"
 buildscript {
     repositories {
         maven {
-            url "http://maven.leadmoad.com/repository/maven-releases/"
-            allowInsecureProtocol = true
+            url "https://maven.leadmoad.com/repository/maven-releases/"
         }
         google()
         mavenCentral()
@@ -21,8 +20,7 @@ buildscript {
 allprojects {
     repositories {
         maven {
-            url "http://maven.leadmoad.com/repository/maven-releases/"
-            allowInsecureProtocol = true
+            url "https://maven.leadmoad.com/repository/maven-releases/"
         }
         google()
         mavenCentral()
