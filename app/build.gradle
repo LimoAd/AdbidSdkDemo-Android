@@ -121,7 +121,7 @@ dependencies {
     implementation(files("libs/noah-12.0.4002-120.aar"))
 
     //广点通
-    implementation(files("libs/adbid_gdt_1.0.12_1127_1958.aar"))
+    implementation(files("libs/adbid_gdt_1.0.12_1127_2038.aar"))
     implementation(files("libs/GDTSDK.unionNormal.4.710.1580.aar"))// 普通版本
 
     //优必客思
