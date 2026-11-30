@@ -7,7 +7,7 @@ android {
     buildToolsVersion rootProject.ext.android.buildToolsVersion
     namespace = "com.yiman.ad.adbid"
     defaultConfig {
-        applicationId "com.adbid.sdk.demo"
+        applicationId "com.chinaath.szxd"
         minSdkVersion rootProject.ext.android.minSdkVersion
         targetSdkVersion rootProject.ext.android.targetSdkVersion
         versionCode 20100019
@@ -140,7 +140,7 @@ dependencies {
 
     //穿山甲(必须与TopOn一起接入)
     implementation(files("libs/open_ad_sdk_7.8.1.4.aar"))
-    implementation(files("libs/adbid_csj_1.0.11_1127_1957.aar"))
+    implementation(files("libs/adbid_csj_1.0.12_1130_1032.aar"))
 
     //AdHub(轻便聚合、倍孜广告)
     implementation(files("libs/adbid_amps_1.0.4_0423_1101.aar"))
