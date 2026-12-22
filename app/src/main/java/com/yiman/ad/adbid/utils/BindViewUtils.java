@@ -129,27 +129,27 @@ public class BindViewUtils {
         }
 
         //Ad Logo
-        View adLogoView = nativeAd.getLogoView();
+       /* View adLogoView = nativeAd.getLogoView();
         if (adLogoView != null) {
             adLogoContainer.setVisibility(View.VISIBLE);
             adLogoContainer.removeAllViews();
             adLogoContainer.addView(adLogoView);
-        } else {
+        } else {*/
             adLogoContainer.setVisibility(View.GONE);
             String adChoiceIconUrl = nativeAd.getAdChoiceIconUrl();
             Bitmap adLogoBitmap = nativeAd.getAdLogoBitmap();
-            if (!TextUtils.isEmpty(adChoiceIconUrl)) {
+            /*if (!TextUtils.isEmpty(adChoiceIconUrl)) {
                 Glide.with(context).load(adChoiceIconUrl)// 圆形裁剪
                         .into(logoView);
                 logoView.setVisibility(View.VISIBLE);
-            } else if (adLogoBitmap != null) {
+            } else*/ if (adLogoBitmap != null) {
                 logoView.setImageBitmap(adLogoBitmap);
                 logoView.setVisibility(View.VISIBLE);
-            } else {
+            } /*else {
                 logoView.setImageBitmap(null);
                 logoView.setVisibility(View.GONE);
-            }
-        }
+            }*/
+        //}
 
         // ad from
         String adFrom = nativeAd.getAdFrom();
